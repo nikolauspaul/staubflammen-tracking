@@ -1,0 +1,13 @@
+# Videos und Ergebnisse nicht ins Repo
+*.mp4
+*.mov
+*.avi
+*.mat
+results/
+results_ANALYSE/
+
+# MATLAB / OS
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
