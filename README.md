@@ -37,4 +37,4 @@ Needs MATLAB with the Image Processing Toolbox. Variable names and comments are 
 ## Notes
 
 - The videos and measurement data are not part of this repo.
-- These are the scripts printed in Appendix A of the thesis, cleaned up a bit. `SAVE_PLOTS` and `SAVE_TABLES` were missing in the printed `analyse.m` and are now defined at the top. An unused block was removed. The fit in the normalised analysis now also runs when plots are switched off. The results don't change.
+- These are the scripts printed in Appendix A of the thesis, just cleaned up a bit.
